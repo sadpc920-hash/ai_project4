@@ -1,0 +1,90 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إضافة تطبيق - تطبيقات الذكاء الاصطناعي</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="nav-logo">الذكاء الاصطناعي</h1>
+            <ul class="nav-menu">
+                <li><a href="home.html" class="nav-link">الرئيسية</a></li>
+                <li><a href="aboutus.html" class="nav-link">من نحن</a></li>
+                <li><a href="apps.html" class="nav-link">التطبيقات</a></li>
+                <li><a href="add_app.html" class="nav-link">إضافة تطبيق</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="form-section">
+            <h2>إضافة تطبيق جديد</h2>
+            <form id="appForm" class="app-form">
+                <div class="form-group">
+                    <label for="appName">اسم التطبيق *</label>
+                    <input type="text" id="appName" name="appName" required>
+                    <small class="error-message" id="appNameError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="companyName">اسم الشركة المطورة *</label>
+                    <input type="text" id="companyName" name="companyName" required>
+                    <small class="error-message" id="companyNameError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="website">الموقع الإلكتروني *</label>
+                    <input type="url" id="website" name="website" required>
+                    <small class="error-message" id="websiteError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label>مجاني/غير مجاني *</label>
+                    <div class="radio-group">
+                        <label>
+                            <input type="radio" name="isFree" value="مجاني" required>
+                            مجاني
+                        </label>
+                        <label>
+                            <input type="radio" name="isFree" value="غير مجاني" required>
+                            غير مجاني
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="category">مجال الاستخدام *</label>
+                    <select id="category" name="category" required>
+                        <option value="">اختر مجال الاستخدام</option>
+                        <option value="Education">التعليم</option>
+                        <option value="Healthcare">الرعاية الصحية</option>
+                        <option value="E-Commerce">التجارة الإلكترونية</option>
+                        <option value="Robotics">الروبوتات</option>
+                        <option value="Finance">التمويل</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="description">شرح مختصر عن التطبيق *</label>
+                    <textarea id="description" name="description" rows="4" required></textarea>
+                </div>
+
+                <div class="form-buttons">
+                    <button type="submit" class="btn btn-primary">إرسال</button>
+                    <button type="reset" class="btn btn-secondary">إعادة</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 جميع الحقوق محفوظة - مجموعة تطبيقات الذكاء الاصطناعي</p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="myFunctions.js"></script>
+</body>
+</html>
